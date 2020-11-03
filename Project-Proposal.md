@@ -25,7 +25,7 @@ The dataset consists of information about 23 carriers and 373 airports from year
 •	Flask
 •	HTML/CSS/Bootstrap
 •	Database Postgress, sqlite
-•	Plotly and other technologies used for mapping.
+•	Plotly/D3 or any other technologies.
 •	Deployment using Heroku
 
 **Actions and Tasks**
