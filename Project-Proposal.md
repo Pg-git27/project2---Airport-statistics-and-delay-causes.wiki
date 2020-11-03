@@ -12,7 +12,7 @@ Weather delays are rather rare and are not primary reasons for flights to be del
 
 **Datasource**:
 The dataset pertaining to flight delays is downloaded from the Bureau of Transportation Statistics (BTS), Airline Service Quality Performance 234 which stores, analyzes and maintains the transportation data.https://www.transtats.bts.gov/OT_Delay/ot_delaycause1.asp?display=download&pn=0&month=&year=
-The dataset consists of information about 23 carriers and 373 airports from year 2014-2019. For the exact geo locations for each airport, we used the dataset airport_codes locations: More info on dataset can be found on this repo.
+The dataset consists of information about 23 carriers and 373 airports from year 2014-2019. For the exact geo locations for each airport, we used the dataset airport_codes locations: More info on dataset can be found on this repo in db folder https://github.com/Pg-git27/proj2.
 
 **Questions (Measures of Airline statistics and delay causes):**
 •	What are the most busiest and least busiest airport and which carrier performs the better over time?
