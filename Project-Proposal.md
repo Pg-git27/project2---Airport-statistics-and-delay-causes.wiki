@@ -38,12 +38,12 @@ The dataset consists of information about 23 carriers and 373 airports from year
 **Team Members: ** 
 Maria Alzaga, Tyler Pohl, Priyanka Garg, Fellipe Lopez and Kasmira Madina
 
-Recommended Role Assignment (may vary)
+**Recommended Role Assignment (may vary)**
 •	Project Manager
 •	Lead Developer -
-•	Frontend Developer 
-•	Backend Developer 
-•	Data Engineer/Data Modeler 
+•	Frontend Developer -Priyanka
+•	Backend Developer -Priyanka
+•	Data Engineer/Data Modeler -Priyanka
 
 ***
 
