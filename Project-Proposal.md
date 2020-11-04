@@ -41,9 +41,9 @@ Maria Alzaga, Tyler Pohl, Priyanka Garg, Fellipe Lopez and Kasmira Madina
 **Recommended Role Assignment (may vary)**
 •	Project Manager
 •	Lead Developer -
-•	Frontend Developer -Priyanka
-•	Backend Developer -Priyanka
-•	Data Engineer/Data Modeler -Priyanka
+•	Frontend Developer -Priyanka,
+•	Backend Developer -Priyanka,
+•	Data Engineer/Data Modeler -Priyanka,
 
 ***
 
