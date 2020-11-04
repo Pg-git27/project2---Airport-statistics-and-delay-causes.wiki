@@ -39,12 +39,12 @@ The dataset consists of information about 23 carriers and 373 airports from year
 Maria Alzaga, Tyler Pohl, Priyanka Garg, Fellipe Lopez and Kasmira Madina
 
 **Recommended Role Assignment (may vary)**
+
 •	Project Manager
 •	Lead Developer -
-•	Frontend Developer -Priyanka,
-•	Backend Developer -Priyanka,
-•	Data Engineer/Data Modeler -Priyanka,
-
+•	Frontend Developer -
+•	Backend Developer -
+•	Data Engineer/Data Modeler -
 ***
 
 UT Data Analysis & Visualization Bootcamp | December 2020
