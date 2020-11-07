@@ -42,8 +42,8 @@ Maria Alzaga, Tyler Pohl, Priyanka Garg, Fellipe Lopez and Kasmira Madina
 
 •	Project Manager
 •	Lead Developer -
-•	Frontend Developer -
-•	Backend Developer -
+•	Frontend Developer - Priyanka Garg
+•	Backend Developer - Priyanka Garg
 •	Data Engineer/Data Modeler -
 ***
 
