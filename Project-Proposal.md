@@ -1,9 +1,25 @@
 Welcome to the proj2 wiki!
 
+**Team Members**
+
+•	Project Manager - Fellipe Lopez, Tyler Pohl
+
+•	Lead Developer - Fellipe Lopez, Tyler Pohl
+
+•	Frontend Developer - Priyanka Garg , Maria Alzaga
+
+•	Backend Developer - Maria Alzaga, Tyler Pohl, Priyanka Garg, Fellipe Lopez and Kasmira Madina
+
+•	Data Engineer/Data Modeler - Fellipe Lopez, Priyanka Garg
+
+
+![](https://github.com/Pg-git27/project2---Airport-statistics-and-delay-causes/blob/main/static/images/delayimage.jpg)
 ***
 
 ## # Airline statistics and delay causes
- 
+
+ ![](static/images/delayed1.jpg)
+
 **Project Description:**
 The overall goal of this project is to investigate the general basis of flight delays and identify airlines, airports and routes with the highest delay rates. Data Flight delay statistics for this project are originally sourced from the Bureau of Transportation Statistics(BTS). The project demonstrates visualizations with multiple views on flight delay dataset across major airports, airlines, routes and months of the year. The airlines report the causes of delays in five broad categories: Air Carrier, Extreme Weather, National Aviation System (NAS), Late-arriving aircraft, Security. It provides users the ability to easily access and interpret timeseries flight delay statistics for various airports spread across the USA and the reason of likelihood a flight will be delayed at a particular airport and the trending performance of a particular airport in terms of its likelihood of flight delay. 
 
@@ -35,18 +51,6 @@ The dataset consists of information about 23 carriers and 373 airports from year
 •	Create the web app using HTML, CSS, Bootstrap, JS.
 •	Plotting the routes and querying the code in flask python
 
-**Team Members: ** 
-Maria Alzaga, Tyler Pohl, Priyanka Garg, Fellipe Lopez and Kasmira Madina
 
-**Recommended Role Assignment (may vary)**
-
-•	Project Manager
-•	Lead Developer -
-•	Frontend Developer - Priyanka Garg
-•	Backend Developer - Priyanka Garg
-•	Data Engineer/Data Modeler -
-***
 
 UT Data Analysis & Visualization Bootcamp | December 2020
-
-
